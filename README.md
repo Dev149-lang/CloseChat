@@ -1,0 +1,1 @@
+CloseChat is a decentralized, local-network messaging application designed to function without an active internet connection. Built for disaster scenarios, power outages, and remote locations, it allows users on the same Wi-Fi router or Local Area Network (LAN) to automatically discover each other and communicate in real-time.
